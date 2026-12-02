@@ -1,0 +1,17 @@
+node_modules/
+web/node_modules/
+web/dist/
+src-tauri/target/
+src-tauri/binaries/spectra-api.exe
+src-tauri/gen/schemas/
+.venv/
+.tools/
+*.sqlite3
+*.db
+.env
+.env.*
+!.env.example
+spectra-data/
+__pycache__/
+*.py[cod]
+*.tsbuildinfo

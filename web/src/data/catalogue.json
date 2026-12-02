@@ -1,0 +1,289 @@
+[
+  {
+    "id": "frameworks",
+    "name": "OSINT automation & investigation",
+    "summary": "Investigation platforms, orchestration, and search systems",
+    "entries": [
+      "SpiderFoot",
+      "Recon-ng",
+      "Maltego",
+      "BBOT",
+      "OpenCTI",
+      "MISP",
+      "OpenSearch",
+      "Photon",
+      "Osmedeus",
+      "OSINT Framework"
+    ]
+  },
+  {
+    "id": "social",
+    "name": "Social media & usernames",
+    "summary": "Public profile research and username discovery",
+    "entries": [
+      "Osintgram",
+      "Instaloader",
+      "Toutatis",
+      "Instagram Monitor",
+      "Zeeschuimer",
+      "Sherlock",
+      "Maigret",
+      "Blackbird",
+      "Social Analyzer",
+      "WhatsMyName",
+      "Snoop",
+      "Nexfil",
+      "Tookie OSINT",
+      "Marple",
+      "Octosuite",
+      "CrossLinked",
+      "Instagram",
+      "Facebook",
+      "X (Twitter)",
+      "TikTok",
+      "Reddit",
+      "YouTube",
+      "LinkedIn",
+      "Pinterest",
+      "GitHub",
+      "Telegram",
+      "Discord",
+      "Mastodon",
+      "Twitch",
+      "Public forums"
+    ]
+  },
+  {
+    "id": "email",
+    "name": "Email intelligence",
+    "summary": "Public email signals and exposure research",
+    "entries": [
+      "Epieos",
+      "Holehe",
+      "GHunt",
+      "Mosint",
+      "h8mail",
+      "EmailRep",
+      "Hunter.io",
+      "Have I Been Pwned",
+      "Intelligence X",
+      "Socialscan",
+      "Profil3r",
+      "Email DNS posture"
+    ]
+  },
+  {
+    "id": "phone",
+    "name": "Phone number intelligence",
+    "summary": "Numbering data and public-source phone research",
+    "entries": [
+      "PhoneInfoga",
+      "Ignorant",
+      "Google libphonenumber",
+      "Numverify",
+      "SearchPhone",
+      "Epieos",
+      "OSINT Industries"
+    ]
+  },
+  {
+    "id": "domain",
+    "name": "Domain, DNS & subdomains",
+    "summary": "Passive domain and public web history sources",
+    "entries": [
+      "OWASP Amass",
+      "Subfinder",
+      "theHarvester",
+      "Findomain",
+      "Assetfinder",
+      "DNSx",
+      "dnsrecon",
+      "Fierce",
+      "crt.sh",
+      "RDAP",
+      "Google Public DNS",
+      "Photon",
+      "Katana",
+      "gau",
+      "waybackurls",
+      "Wayback Machine"
+    ]
+  },
+  {
+    "id": "infrastructure",
+    "name": "IP, network & infrastructure",
+    "summary": "Internet infrastructure and authorized network assessment",
+    "entries": [
+      "Shodan",
+      "Censys",
+      "FOFA",
+      "ZoomEye",
+      "Criminal IP",
+      "GreyNoise",
+      "AbuseIPDB",
+      "IPinfo",
+      "RIPEstat",
+      "BGPView",
+      "Nmap",
+      "RustScan",
+      "httpx"
+    ]
+  },
+  {
+    "id": "media",
+    "name": "Image, video & media",
+    "summary": "Media metadata, public search, OCR, and file analysis",
+    "entries": [
+      "ExifTool",
+      "Google Lens",
+      "TinEye",
+      "Bing Visual Search",
+      "InVID-WeVerify",
+      "FFmpeg",
+      "yt-dlp",
+      "gallery-dl",
+      "OpenCV",
+      "Tesseract OCR",
+      "PaddleOCR",
+      "PhotoPrism",
+      "dupeGuru"
+    ]
+  },
+  {
+    "id": "geoint",
+    "name": "Geolocation & GEOINT",
+    "summary": "Mapping, public geodata, and imagery sources",
+    "entries": [
+      "OpenStreetMap",
+      "Nominatim",
+      "Overpass API",
+      "GeoPy",
+      "QGIS",
+      "Google Earth",
+      "Sentinel Hub",
+      "NASA Worldview",
+      "ADS-B Exchange",
+      "MarineTraffic"
+    ]
+  },
+  {
+    "id": "organization",
+    "name": "Organizations & public records",
+    "summary": "Company, public-record, and web archive sources",
+    "entries": [
+      "OpenCorporates",
+      "Companies House API",
+      "SEC EDGAR",
+      "ICIJ Offshore Leaks",
+      "Wikidata",
+      "Wikipedia",
+      "GitHub API",
+      "Google Programmable Search",
+      "Common Crawl",
+      "Internet Archive"
+    ]
+  },
+  {
+    "id": "developer",
+    "name": "GitHub, developer & technology",
+    "summary": "Public code, secret scanning, and technology profiling",
+    "entries": [
+      "GitHub API",
+      "Octosuite",
+      "GitFive",
+      "GitXray",
+      "Gitleaks",
+      "TruffleHog",
+      "gitGraber",
+      "BuiltWith",
+      "Wappalyzer",
+      "WhatWeb",
+      "Retire.js"
+    ]
+  },
+  {
+    "id": "threat",
+    "name": "Threat intelligence & malware",
+    "summary": "Public threat feeds, analysis frameworks, and vulnerability data",
+    "entries": [
+      "VirusTotal",
+      "AlienVault OTX",
+      "URLhaus",
+      "ThreatFox",
+      "MalwareBazaar",
+      "Feodo Tracker",
+      "YARA",
+      "CAPE Sandbox",
+      "Ghidra",
+      "FLOSS",
+      "Sigma",
+      "MITRE ATT&CK",
+      "NVD",
+      "CISA KEV",
+      "EPSS"
+    ]
+  },
+  {
+    "id": "historical",
+    "name": "Historical web & public sources",
+    "summary": "Web archives, URL analysis, and public-source research",
+    "entries": [
+      "Wayback Machine",
+      "Common Crawl",
+      "urlscan.io",
+      "AlienVault OTX",
+      "Intelligence X",
+      "Ahmia",
+      "Tor Browser",
+      "changedetection.io",
+      "Webrecorder"
+    ]
+  },
+  {
+    "id": "blockchain",
+    "name": "Cryptocurrency & blockchain",
+    "summary": "Public blockchain explorers and abuse reporting",
+    "entries": [
+      "Blockchair",
+      "Etherscan API",
+      "Blockchain.com Explorer",
+      "mempool.space",
+      "Blockscout",
+      "Chainabuse",
+      "Arkham Intelligence"
+    ]
+  },
+  {
+    "id": "analysis",
+    "name": "Analysis, correlation & reporting",
+    "summary": "Data processing, graph analysis, interchange, and local AI",
+    "entries": [
+      "NetworkX",
+      "Cytoscape.js",
+      "Gephi",
+      "ECharts",
+      "Polars",
+      "Pandas",
+      "SQLite",
+      "STIX 2.1",
+      "TAXII 2.1",
+      "ReportLab",
+      "Ollama"
+    ]
+  },
+  {
+    "id": "social-apis",
+    "name": "Additional social research",
+    "summary": "Public channels and official or eligibility-based platform access",
+    "entries": [
+      "Telegram public channel research",
+      "Telethon (permitted public-source integrations)",
+      "TGStat",
+      "Reddit public search",
+      "Arctic Shift",
+      "Official X API",
+      "TikTok Research API (eligibility permitting)",
+      "Official platform APIs"
+    ]
+  }
+]
